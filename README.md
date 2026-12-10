@@ -79,7 +79,7 @@ The project aims to:
 **Step 1:** Clone the repository.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/bank-customer-segmentation-dbscan.git
+git clone https://github.com/raniyamumtaz291-tech/bank-customer-segmentation-dbscan.git
 ```
 
 **Step 2:** Navigate to the project folder.
